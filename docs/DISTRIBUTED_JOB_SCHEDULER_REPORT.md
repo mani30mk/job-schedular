@@ -1,6 +1,7 @@
 # Distributed Job Scheduler — Technical Report & Assignment Submission
 
 > **Project Title:** Production-Grade Distributed Job Scheduling Platform  
+> **GitHub Repository:** [https://github.com/mani30mk/job-schedular](https://github.com/mani30mk/job-schedular)  
 > **Tech Stack:** Node.js, Express, TypeScript, MongoDB (Mongoose), Redis (ioredis), React, Vite, Socket.io, Recharts, Vitest  
 > **Repository Deliverables:** System Architecture, ER Diagram, Database Design, API Reference, Concurrency & Reliability Analysis, Design Decisions, Automated Test Suite  
 

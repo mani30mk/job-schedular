@@ -1,5 +1,7 @@
 # Distributed Job Scheduler
 
+> **GitHub Repository:** [https://github.com/mani30mk/job-schedular](https://github.com/mani30mk/job-schedular)
+
 A production-grade distributed job scheduling system built with the MERN stack (MongoDB, Express, React, Node.js) plus Redis for distributed coordination.
 
 ## Features
