@@ -187,9 +187,10 @@ job-schedular/
 │       ├── pages/           # Dashboard, Projects, Queues, Jobs, Workers, DLQ
 │       └── hooks/           # usePolling
 └── docs/
-    ├── architecture.md      # System architecture + recovery + tenant isolation
-    ├── er-diagram.md        # Mermaid ER diagram
-    └── design-decisions.md  # 13 trade-offs + locked decisions + glossary
+    ├── DISTRIBUTED_JOB_SCHEDULER_REPORT.md  # Complete Technical & Assignment Report
+    ├── architecture.md                      # System architecture + recovery + tenant isolation
+    ├── er-diagram.md                        # Mermaid ER diagram & index definitions
+    └── design-decisions.md                  # 13 trade-offs + locked decisions + glossary
 ```
 
 ## Job Lifecycle
